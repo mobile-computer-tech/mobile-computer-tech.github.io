@@ -1,364 +1,1115 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="scroll-smooth">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mobile Computer Tech – Call me with your computer issues!</title>
-<meta name="description" content="Mobile computer repair diagnostics installation support">
-<link rel="canonical" href="https://www.mobilecomputertech.ca/">
-<link rel="dns-prefetch" href="//www.googletagmanager.com">
-<link rel="icon" href="./assets/img/favicon-32.jpg" sizes="32x32">
-<link rel="icon" href="./assets/img/favicon-192.jpg" sizes="192x192">
-<link rel="apple-touch-icon" href="./assets/img/favicon-192.jpg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mobile Computer Tech | Honest On-Site & Remote Tech Support in Vancouver</title>
+  <meta name="description" content="Skip the repair shop queues. Direct, honest remote or on-site computer support in Vancouver, BC from Roy, a retired Silicon Valley engineer. Free 10-min consult." />
 
-<link rel="stylesheet" href="./assets/css/layout.css">
-<link rel="stylesheet" href="./assets/css/magnific-popup.css">
-<link rel="stylesheet" href="./assets/css/base.css">
-<link rel="stylesheet" href="./assets/css/skin.css">
-<link rel="stylesheet" href="./assets/css/animate.css">
+  <!-- Custom SVG Favicon (Mobile Computer Tech Logo) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230F172A'/%3E%3Crect x='12' y='16' width='40' height='27' rx='4' fill='%231E293B' stroke='%23F8FAFC' stroke-width='3.5'/%3E%3Cpath d='M8 49H56' stroke='%23F8FAFC' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M32 20.5C28.4 20.5 25.5 23.3 25.5 26.8C25.5 31.3 32 37.5 32 37.5C32 37.5 38.5 31.3 38.5 26.8C38.5 23.3 35.6 20.5 32 20.5Z' fill='%233B82F6'/%3E%3Ccircle cx='32' cy='26.5' r='2.6' fill='%23FFFFFF'/%3E%3Ccircle cx='51' cy='13' r='4.5' fill='%2310B981' stroke='%230F172A' stroke-width='2'/%3E%3C/svg%3E"
+  />
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=GT-KDTP6SKG"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag("set","linker",{"domains":["www.mobilecomputertech.ca"]});
-gtag("js", new Date());
-gtag("config", "GT-KDTP6SKG");
-</script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+          colors: {
+            slate: {
+              900: '#0F172A',
+              50: '#F8FAFC',
+            },
+            blue: {
+              600: '#2563EB',
+            },
+            emerald: {
+              600: '#059669',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <!-- Lucide Icons via CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Subtle accordion transition and custom focus polish */
+    .accordion-content {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease-out;
+    }
+    .accordion-content.open {
+      grid-template-rows: 1fr;
+    }
+    .accordion-inner {
+      overflow: hidden;
+    }
+    /* Prevent background scroll when modal is open */
+    body.modal-open {
+      overflow: hidden;
+    }
+  </style>
 </head>
-<body class="fl-builder fl-no-js fl-framework-base fl-full-width" itemscope itemtype="https://schema.org/WebPage">
-<a aria-label="Skip to content" class="fl-screen-reader-text" href="#fl-main-content">Skip to content</a>
-<div class="fl-page">
-	<div id="fl-main-content" class="fl-page-content" itemprop="mainContentOfPage" role="main">
 
-<div class="fl-content-full container">
-	<div class="row">
-		<div class="fl-content col-md-12">
-			<article class="fl-post" itemscope itemtype="https://schema.org/CreativeWork">
-				<div class="fl-post-content clearfix" itemprop="text">
-					<div class="fl-builder-content fl-builder-content-10 fl-builder-content-primary fl-builder-global-templates-locked" data-post-id="10"><div class="fl-row fl-row-full-width fl-row-bg-photo fl-node-q1uxi5fagevl fl-row-default-height fl-row-align-center fl-row-bg-overlay" data-node="q1uxi5fagevl">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #ffffff">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+<body class="bg-slate-50 text-slate-900 font-sans antialiased selection:bg-blue-100 selection:text-blue-900">
 
-<div class="fl-col-group fl-node-cpx5lkh7nvwm fl-col-group-equal-height fl-col-group-align-center fl-col-group-custom-width" data-node="cpx5lkh7nvwm">
-			<div class="fl-col fl-node-w4ftp6n1g3jr fl-col-bg-color fl-col-small-custom-width" data-node="w4ftp6n1g3jr">
-	<div class="fl-col-content fl-node-content"><h1 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-u75shzro4fm2" data-node="u75shzro4fm2">
-			Having a computer problem in Vancouver? I can help.	</h1>
-<div class="fl-module fl-module-rich-text fl-rich-text fl-node-yp75ul4jrszf" data-node="yp75ul4jrszf">
-	<p>Call or Text me at <a href="tel:7788196841">(778) 819-6841</a> for a free 10-minute consultation.&nbsp;For non-urgent matters, please fill out the <a href="#cif">customer intake form below.</a></p>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-p5ls0vxcnfda fl-row-default-height fl-row-align-center" data-node="p5ls0vxcnfda">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #275b68">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+  <!-- =========================================================
+       STICKY HEADER / NAVIGATION
+       ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16 md:h-20">
+        <!-- Brand Logo -->
+        <a href="#" class="flex items-center gap-2.5 group focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-xl p-1 -ml-1">
+          <!-- Custom Mobile Computer Tech SVG Logo -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 64 64"
+            class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl shadow-sm shrink-0 transition-transform duration-200 group-hover:scale-105"
+            role="img"
+            aria-label="Mobile Computer Tech Logo"
+          >
+            <rect width="64" height="64" rx="16" fill="#0F172A" />
+            <rect x="12" y="16" width="40" height="27" rx="4" fill="#1E293B" stroke="#F8FAFC" stroke-width="3.5" />
+            <path d="M8 49H56" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" />
+            <path d="M32 20.5C28.4 20.5 25.5 23.3 25.5 26.8C25.5 31.3 32 37.5 32 37.5C32 37.5 38.5 31.3 38.5 26.8C38.5 23.3 35.6 20.5 32 20.5Z" fill="#3B82F6" />
+            <circle cx="32" cy="26.5" r="2.6" fill="#FFFFFF" />
+            <circle cx="51" cy="13" r="4.5" fill="#10B981" stroke="#0F172A" stroke-width="2" />
+          </svg>
+          <div class="leading-tight">
+            <span class="block text-base sm:text-lg font-bold tracking-tight text-slate-900">Mobile Computer Tech</span>
+            <span class="block text-xs font-medium text-slate-500">Vancouver, BC • Est. 2023</span>
+          </div>
+        </a>
 
-<div class="fl-col-group fl-node-lt3vdun4qi1r fl-col-group-equal-height fl-col-group-align-center fl-col-group-custom-width" data-node="lt3vdun4qi1r">
-			<div class="fl-col fl-node-xjr2u4w8ympl fl-col-bg-color fl-col-small-custom-width" data-node="xjr2u4w8ympl">
-	<div class="fl-col-content fl-node-content"><h2 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-xks2ht8w1va3" data-node="xks2ht8w1va3">
-			Technology Expert Who Comes to You!	</h2>
-<div class="fl-module fl-module-rich-text fl-rich-text fl-node-vyn67tx2h9fc" data-node="vyn67tx2h9fc">
-	<p dir="auto">Technology empowers us, but technical issues can be incredibly frustrating. Traditional repair options often involve inconvenient trips to distant repair shops, concerns about unnecessary upselling, and lengthy wait times for support. Sending devices to remote repair centers introduces further uncertainty and potential delays.</p>
-<div class="my-2"></div>
-<p dir="auto">We believe there's a better way. Imagine having direct access to a skilled technology professional who provides clear, honest advice and offers convenient on-site support when remote troubleshooting isn't enough.</p>
-<div class="my-2"></div>
-<p dir="auto">Introducing <strong>Mobile Computer Tech!</strong> – bringing expert technology solutions directly to you.</p>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-2wrhq6cm4u98 fl-row-default-height fl-row-align-center" data-node="2wrhq6cm4u98">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #275b68">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+        <!-- Desktop Navigation -->
+        <nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <a href="#services" class="hover:text-slate-900 transition-colors py-2">Services</a>
+          <a href="#how-it-works" class="hover:text-slate-900 transition-colors py-2">How It Works</a>
+          <a href="#pricing" class="hover:text-slate-900 transition-colors py-2">Pricing</a>
+          <a href="#about" class="hover:text-slate-900 transition-colors py-2">About Roy</a>
+          <a href="#contact" class="hover:text-slate-900 transition-colors py-2">Contact</a>
+        </nav>
 
-<div class="fl-col-group fl-node-hbotf7qlxvec fl-col-group-equal-height fl-col-group-align-center fl-col-group-custom-width" data-node="hbotf7qlxvec">
-			<div class="fl-col fl-node-9wi0unqgapl6 fl-col-bg-color fl-col-small-custom-width" data-node="9wi0unqgapl6">
-	<div class="fl-col-content fl-node-content"><h2 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-7xqay51cbp9u" data-node="7xqay51cbp9u">
-			When You Should Call Me	</h2>
-<div class="fl-module fl-module-rich-text fl-rich-text fl-node-idbaj9oytp37" data-node="idbaj9oytp37">
-	<ul>
-<li>"My computer isn't working"</li>
-<li>You have concerns about your cybersecurity</li>
-<li>You want some unbiased advice on buying computer hardware</li>
-<li>You want to learn how technology works!</li>
-</ul>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-ugm28ijhp6k1 fl-row-default-height fl-row-align-center" data-node="ugm28ijhp6k1">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #820263">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+        <!-- Desktop Call CTA + Mobile Menu Button -->
+        <div class="flex items-center gap-2">
+          <a
+            href="tel:+17788196841"
+            class="hidden md:inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-4 py-2.5 rounded-xl shadow-sm transition-all min-h-[44px]"
+          >
+            <i data-lucide="phone" class="w-4 h-4"></i>
+            <span>(778) 819-6841</span>
+          </a>
 
-<div class="fl-col-group fl-node-htl5qsc7kuxb fl-col-group-equal-height fl-col-group-align-center fl-col-group-custom-width" data-node="htl5qsc7kuxb">
-			<div class="fl-col fl-node-ncv09hmwogiu fl-col-bg-color fl-col-small-custom-width" data-node="ncv09hmwogiu">
-	<div class="fl-col-content fl-node-content"><h2 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-tecmvxl36f4r" data-node="tecmvxl36f4r">
-			About Me	</h2>
-<div role="figure" class="fl-module fl-module-photo fl-photo fl-photo-align-center fl-node-wfqin1p5tas9" data-node="wfqin1p5tas9" itemscope itemtype="https://schema.org/ImageObject">
-	<div class="fl-photo-content fl-photo-img-jpg">
-				<a href="https://www.linkedin.com/in/parkroyk/" target="_blank" rel="noopener nofollow" itemprop="url">
-				<img width="279" height="300" class="fl-photo-img" src="./assets/img/roy-face-279x300.jpg" alt="Roy face" title="Roy face" loading="lazy" itemprop="image" srcset="./assets/img/roy-face-279x300.jpg 279w, ./assets/img/roy-face-768x825.jpg 768w" sizes="(max-width: 279px) 100vw, 279px">
-				</a>
-					</div>
-	</div>
-<div class="fl-module fl-module-rich-text fl-rich-text fl-node-ygmvdir0ef71" data-node="ygmvdir0ef71">
-	<p dir="auto">I am a retired Silicon Valley software engineer with a lifelong passion for computers, dating back to 1984. Throughout my career, I have developed extensive software solutions and led teams of IT professionals in cutting-edge bio-tech startup companies.</p>
-<div class="my-2"></div>
-<p dir="auto">After several years of enjoying early retirement, I realized the value of applying my skills to benefit my local community and foster meaningful engagement. I launched this venture with the primary goal of giving back and connecting with others.</p>
-<div class="my-2"></div>
-<p dir="auto">While I would ideally offer my services pro bono, my wife encourages a modest fee to compensate for time away from family. I am happy to discuss flexible arrangements for those with limited financial resources.</p>
-<p dir="auto">Please feel free to contact me at <a href="tel:7788196841">(778) 819-6841</a> if you require assistance. I look forward to the opportunity to serve you.</p>
-<p>&nbsp;</p>
-<p>Roy</p>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-gfqjs5ex7lzu fl-row-default-height fl-row-align-center" data-node="gfqjs5ex7lzu">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #275b68">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+          <!-- Mobile Hamburger Menu Toggle -->
+          <button
+            id="mobileMenuBtn"
+            type="button"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            class="md:hidden inline-flex items-center justify-center w-12 h-12 rounded-xl text-slate-700 hover:bg-slate-100 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 transition-colors"
+          >
+            <i id="menuIconOpen" data-lucide="menu" class="w-6 h-6"></i>
+            <i id="menuIconClose" data-lucide="x" class="w-6 h-6 hidden"></i>
+          </button>
+        </div>
+      </div>
+    </div>
 
-<div class="fl-col-group fl-node-xhcfbselztmw" data-node="xhcfbselztmw">
-			<div class="fl-col fl-node-1ge3htcpr9dy fl-col-bg-color" data-node="1ge3htcpr9dy">
-	<div class="fl-col-content fl-node-content"><h2 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-lszhipg76mv1" data-node="lszhipg76mv1">
-			How I work	</h2>
-<div class="fl-module fl-module-rich-text fl-rich-text fl-node-wvl3kd2tz8cn" data-node="wvl3kd2tz8cn">
-	<ol>
-<li dir="auto"><strong>Contact Me:</strong> Please call or text, or complete the <a href="#cif">customer intake form below</a> for non-urgent inquiries.</li>
-<li dir="auto"><strong>Initial Consultation:</strong> We’ll schedule a phone or FaceTime/Zoom consultation. If I can resolve your issue within 10 minutes, the consultation is complimentary.</li>
-<li><strong>Service &amp; Estimate:</strong> For more complex issues, I can attempt a remote fix via FaceTime/Zoom or, if necessary, provide on-site support. I’ll provide a clear estimate based on our standard hourly rate (see below), and travel fees will only apply for locations more than 10 minutes away (from Oakridge).</li>
-<li><strong>Parts Procurement:</strong> Should replacement parts be required, I will gladly recommend reputable suppliers, allowing you to maintain control over your purchases and warranty claims.</li>
-<li><strong>Transparent Communication:</strong> I am committed to open and honest communication. You will be immediately informed of any changes to the scope of work or associated costs.</li>
-</ol>
-</div>
-</div>
-</div>
-	</div>
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-white border-b border-slate-200 shadow-lg">
+      <nav aria-label="Mobile Navigation" class="px-4 pt-2 pb-5 space-y-1">
+        <a href="#services" class="mobile-nav-link flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium text-slate-800 hover:bg-slate-50 min-h-[48px]">
+          <span>Services</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#how-it-works" class="mobile-nav-link flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium text-slate-800 hover:bg-slate-50 min-h-[48px]">
+          <span>How It Works</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#pricing" class="mobile-nav-link flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium text-slate-800 hover:bg-slate-50 min-h-[48px]">
+          <span>Transparent Pricing</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#about" class="mobile-nav-link flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium text-slate-800 hover:bg-slate-50 min-h-[48px]">
+          <span>About Roy</span>
+          <i data-lucide="chevron-right" class="w-4 h-4 text-slate-400"></i>
+        </a>
+        <a href="#contact" class="mobile-nav-link flex items-center justify-between px-4 py-3.5 rounded-xl text-base font-medium text-blue-600 bg-blue-50/70 hover:bg-blue-50 min-h-[48px]">
+          <span>Request Help</span>
+          <i data-lucide="arrow-right" class="w-4 h-4 text-blue-600"></i>
+        </a>
+      </nav>
+    </div>
+  </header>
 
-<div class="fl-col-group fl-node-msclfb8059t4" data-node="msclfb8059t4">
-			<div class="fl-col fl-node-2ekulsfmg7na fl-col-bg-color" data-node="2ekulsfmg7na">
-	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-pp-pricing-table fl-node-zwd20kqpt7mf" data-node="zwd20kqpt7mf">
-	<div class="fl-module-content fl-node-content">
+  <main>
+    <!-- =========================================================
+         1. HERO SECTION
+         ========================================================= -->
+    <section class="relative bg-white border-b border-slate-200/80 overflow-hidden">
+      <!-- Subtle decorative background glow -->
+      <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_rgba(37,99,235,0.06),_transparent_55%)]"></div>
 
-<div class="pp-pricing-table pp-pricing-table-spacing-12">
+      <div class="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-12 sm:pt-16 sm:pb-20">
+        <div class="max-w-3xl">
+          <!-- Emerald Trust Badge -->
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs sm:text-sm font-semibold mb-5">
+            <span class="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
+            <span>Tinkering Since 1984 • Serving Vancouver Since 2023</span>
+          </div>
 
+          <!-- Headline -->
+          <h1 class="text-3xl sm:text-5xl lg:text-[3.25rem] font-extrabold tracking-tight text-slate-900 leading-[1.15]">
+            Having a computer problem in Vancouver? <span class="text-blue-600">I can help.</span>
+          </h1>
 
-	<div class="pp-pricing-table-colset">
+          <!-- Subheadline -->
+          <p class="mt-4 sm:mt-5 text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl">
+            Clear, honest on-site and remote tech support without the repair-shop hassle or upselling. Start with a free 10-minute phone or Zoom consultation.
+          </p>
 
-		<div class="pp-pricing-table-col pp-pricing-table-card pp-pricing-table-col-4 pp-has-featured-title">
-		<div class="pp-pricing-table-column pp-pricing-table-column-0">
-											<div class="pp-pricing-featured-title">
-					<span>10-min Diagnostics</span>
-				</div>
-										<div class="pp-pricing-table-inner-wrap">
-				<div class="pp-pricing-table-header">
-										<div class="pp-pricing-table-price pp-price-primary">
-						FREE! <span class="pp-pricing-table-duration"></span>
-					</div>
-																<h4 class="pp-pricing-table-title">over the phone / video call</h4>
-									</div>
+          <!-- Primary & Secondary CTAs (Generous >=48px tap targets) -->
+          <div class="mt-7 sm:mt-8 flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3">
+            <a
+              href="tel:+17788196841"
+              class="inline-flex items-center justify-center gap-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all min-h-[52px] text-base"
+            >
+              <i data-lucide="phone-call" class="w-5 h-5"></i>
+              <span>Call (778) 819-6841</span>
+            </a>
 
-				<ul class="pp-pricing-table-features" role="list"><li role="listitem" class="pp-pricing-table-item-1"><div class="pp-pricing-table-item"><span class="pp-pricing-table-item-text"></span></div></li></ul>				<div class="fl-button-wrap fl-button-width-full fl-button-center">
-			<a href="#cif" target="_self" class="fl-button pp-pricing-package-button" role="button">
-							<span class="fl-button-text">Get Started</span>
-					</a>
-</div>
-			</div>
-		</div>
-	</div>
-		<div class="pp-pricing-table-col pp-pricing-table-card pp-pricing-table-col-4 pp-has-featured-title">
-		<div class="pp-pricing-table-column pp-pricing-table-column-1">
-											<div class="pp-pricing-featured-title">
-					<span>Standard Rate</span>
-				</div>
-										<div class="pp-pricing-table-inner-wrap">
-				<div class="pp-pricing-table-header">
-										<div class="pp-pricing-table-price pp-price-primary">
-						$180 <span class="pp-pricing-table-duration">per Hour</span>
-					</div>
-																<h4 class="pp-pricing-table-title">for businesses, PRECs (1/2 hour minimum)</h4>
-									</div>
+            <a
+              href="sms:+17788196841"
+              class="inline-flex items-center justify-center gap-2.5 bg-slate-900 hover:bg-slate-800 active:bg-slate-950 text-white font-semibold px-6 py-3.5 rounded-xl shadow-sm transition-all min-h-[52px] text-base"
+            >
+              <i data-lucide="message-square" class="w-5 h-5"></i>
+              <span>Text Roy</span>
+            </a>
 
-				<ul class="pp-pricing-table-features" role="list"><li role="listitem" class="pp-pricing-table-item-1"><div class="pp-pricing-table-item"><span class="pp-pricing-table-item-text"></span></div></li></ul>				<div class="fl-button-wrap fl-button-width-full fl-button-center">
-			<a href="#cif" target="_self" class="fl-button pp-pricing-package-button" role="button">
-							<span class="fl-button-text">Get Started</span>
-					</a>
-</div>
-			</div>
-		</div>
-	</div>
-		<div class="pp-pricing-table-col pp-pricing-table-card pp-pricing-table-col-4 pp-has-featured-title">
-		<div class="pp-pricing-table-column pp-pricing-table-column-2">
-											<div class="pp-pricing-featured-title">
-					<span>Community Rate</span>
-				</div>
-										<div class="pp-pricing-table-inner-wrap">
-				<div class="pp-pricing-table-header">
-										<div class="pp-pricing-table-price pp-price-primary">
-						$90 <span class="pp-pricing-table-duration">per Hour</span>
-					</div>
-																<h4 class="pp-pricing-table-title">for individuals, non-profits in Vancouver (1/2 hour minimum)</h4>
-									</div>
+            <a
+              href="#contact"
+              class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold px-6 py-3.5 rounded-xl transition-all min-h-[52px] text-base"
+            >
+              <span>Request Help</span>
+              <i data-lucide="arrow-down" class="w-4 h-4 text-slate-500"></i>
+            </a>
+          </div>
 
-				<ul class="pp-pricing-table-features" role="list"><li role="listitem" class="pp-pricing-table-item-1"><div class="pp-pricing-table-item"><span class="pp-pricing-table-item-text"></span></div></li></ul>				<div class="fl-button-wrap fl-button-width-full fl-button-center">
-			<a href="#cif" target="_self" class="fl-button pp-pricing-package-button" role="button">
-							<span class="fl-button-text">Get Started</span>
-					</a>
-</div>
-			</div>
-		</div>
-	</div>
-		<div class="pp-pricing-table-col pp-pricing-table-card pp-pricing-table-col-4 pp-has-featured-title">
-		<div class="pp-pricing-table-column pp-pricing-table-column-3">
-											<div class="pp-pricing-featured-title">
-					<span>Low-income Discount</span>
-				</div>
-										<div class="pp-pricing-table-inner-wrap">
-				<div class="pp-pricing-table-header">
-										<div class="pp-pricing-table-price pp-price-primary">
-						$0* <span class="pp-pricing-table-duration"></span>
-					</div>
-																<h4 class="pp-pricing-table-title">pay what you can</h4>
-									</div>
+          <!-- Quick Trust Strip -->
+          <div class="mt-8 pt-6 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            <div class="flex items-center gap-2.5 text-sm font-medium text-slate-700">
+              <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="map-pin" class="w-4 h-4"></i>
+              </div>
+              <span>Serving Vancouver Since 2023</span>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm font-medium text-slate-700">
+              <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="cpu" class="w-4 h-4"></i>
+              </div>
+              <span>Lifelong Tech Tinkerer Since 1984</span>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm font-medium text-slate-700">
+              <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="award" class="w-4 h-4"></i>
+              </div>
+              <span>Retired Silicon Valley Engineer</span>
+            </div>
+            <div class="flex items-center gap-2.5 text-sm font-medium text-slate-700">
+              <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
+                <i data-lucide="shield-check" class="w-4 h-4"></i>
+              </div>
+              <span>No Upselling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-				<ul class="pp-pricing-table-features" role="list"><li role="listitem" class="pp-pricing-table-item-1"><div class="pp-pricing-table-item"><span class="pp-pricing-table-item-text"></span></div></li></ul>				<div class="fl-button-wrap fl-button-width-full fl-button-center">
-			<a href="#cif" target="_self" class="fl-button pp-pricing-package-button" role="button">
-							<span class="fl-button-text">Get Started</span>
-					</a>
-</div>
-			</div>
-		</div>
-	</div>
-		</div>
-</div>
-	</div>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-full-width fl-row-bg-none fl-node-2781k9erqval fl-row-default-height fl-row-align-center" data-node="2781k9erqval">
-	<div class="fl-row-content-wrap">
-		    <div class="pp-row-separator pp-row-separator-bottom pp-separator-mountains" style="color: #470024">
-        <div class="pp-mountains-separator">
-	<svg fill="currentColor" xmlns="http://www.w3.org/2000/svg" viewbox="0 0 1000 300" preserveaspectratio="none" role="presentation">
-		<path d="M 1014 264 v 122 h -808 l -172 -86 s 310.42 -22.84 402 -79 c 106 -65 154 -61 268 -12 c 107 46 195.11 5.94 275 137 z"></path>
-		<path d="M -302 55 s 235.27 208.25 352 159 c 128 -54 233 -98 303 -73 c 92.68 33.1 181.28 115.19 235 108 c 104.9 -14 176.52 -173.06 267 -118 c 85.61 52.09 145 123 145 123 v 74 l -1306 10 z"></path>
-		<path d="M -286 255 s 214 -103 338 -129 s 203 29 384 101 c 145.57 57.91 178.7 50.79 272 0 c 79 -43 301 -224 385 -63 c 53 101.63 -62 129 -62 129 l -107 84 l -1212 12 z"></path>
-		<path d="M -24 69 s 299.68 301.66 413 245 c 8 -4 233 2 284 42 c 17.47 13.7 172 -132 217 -174 c 54.8 -51.15 128 -90 188 -39 c 76.12 64.7 118 99 118 99 l -12 132 l -1212 12 z"></path>
-		<path d="M -12 201 s 70 83 194 57 s 160.29 -36.77 274 6 c 109 41 184.82 24.36 265 -15 c 55 -27 116.5 -57.69 214 4 c 49 31 95 26 95 26 l -6 151 l -1036 10 z"></path>
-	</svg>
-</div>    </div>
-    				<div class="fl-row-content fl-row-full-width fl-node-content">
+    <!-- =========================================================
+         2. SERVICES ("WHEN YOU SHOULD CALL ME")
+         ========================================================= -->
+    <section id="services" class="py-14 sm:py-20 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Services</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            When You Should Call Me
+          </h2>
+          <p class="mt-2 text-slate-600 text-base">
+            Clear, jargon-free help for everyday computer frustrations, security, and smarter buying decisions.
+          </p>
+        </div>
 
-<div class="fl-col-group fl-node-prm8fs4ylukh" data-node="prm8fs4ylukh">
-			<div class="fl-col fl-node-uhpifxynva3k fl-col-bg-color" data-node="uhpifxynva3k">
-	<div class="fl-col-content fl-node-content"><h2 class="fl-module fl-module-heading fl-heading fl-heading-text fl-node-q1ywv75dhgn9" id="cif" data-node="q1ywv75dhgn9">Mobile Computer Tech Customer Intake Form</h2>
-<div class="fl-module fl-module-html fl-html fl-node-g1wo6ndqymuk" data-node="g1wo6ndqymuk">
-	<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSfYfgujuIW48vyO_YvAvJbN2gve83pRj37pC5pZ-Utx2qQUug/viewform?embedded=true" width="1000" height="2800" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe></div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-<div class="fl-row fl-row-fixed-width fl-row-bg-none fl-node-nc9zaogskux0 fl-row-default-height fl-row-align-center" data-node="nc9zaogskux0">
-	<div class="fl-row-content-wrap">
-						<div class="fl-row-content fl-row-fixed-width fl-node-content">
+        <div class="mt-8 sm:mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+          <!-- Service 1 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
+              <i data-lucide="wrench" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">"My Computer Isn't Working"</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Fast diagnostics for slow PCs & Macs, stubborn Wi-Fi drops, printer headaches, software crashes, and startup issues.
+            </p>
+          </div>
 
-<div class="fl-col-group fl-node-bl3cvfeush9z" data-node="bl3cvfeush9z">
-			<div class="fl-col fl-node-c64pzg10tbyh fl-col-bg-color" data-node="c64pzg10tbyh">
-	<div class="fl-col-content fl-node-content"><div class="fl-module fl-module-rich-text fl-rich-text fl-node-wk0xbz84hvjp" data-node="wk0xbz84hvjp">
-	<p style="text-align: center;"><a href="tel:7788196841">(778) 819-6841</a>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 170-422 Richard St&nbsp; Vancouver BC V6B 2Z4&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; GST Reg No. 86326 9569 RT 0001</p>
-</div>
-</div>
-</div>
-	</div>
-		</div>
-	</div>
-</div>
-</div>
-				</div>
-			</article>
-		</div>
-	</div>
-</div>
+          <!-- Service 2 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center mb-4">
+              <i data-lucide="key-round" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Password & Account Security</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Ditch the little black book of sticky notes. I'll help you set up a safe, simple password manager and two-factor protection.
+            </p>
+          </div>
 
-	</div>
-</div>
-<script src="./assets/js/jquery.min.js"></script>
-<script src="./assets/js/layout.js"></script>
-<script src="./assets/js/throttle-debounce.min.js"></script>
-<script src="./assets/js/magnific-popup.min.js"></script>
-<script>
-var themeopts = {"medium_breakpoint":"992","mobile_breakpoint":"768","lightbox":"enabled","scrollTopPosition":"800"};
-</script>
-<script src="./assets/js/theme.js"></script>
+          <!-- Service 3 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center mb-4">
+              <i data-lucide="shield-alert" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Online Fraud Protection</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Learn how to spot scams, phishing emails, and fake tech support pop-ups so your personal and financial data stays safe.
+            </p>
+          </div>
+
+          <!-- Service 4 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow">
+            <div class="w-11 h-11 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center mb-4">
+              <i data-lucide="scale" class="w-5 h-5"></i>
+            </div>
+            <h3 class="text-lg font-bold text-slate-900">Unbiased Buying Advice</h3>
+            <p class="mt-2 text-sm text-slate-600 leading-relaxed">
+              Honest hardware and software recommendations tailored to your budget—with zero commissions, kickbacks, or upsells.
+            </p>
+          </div>
+
+          <!-- Service 5 -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-md transition-shadow md:col-span-2 lg:col-span-2">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-4">
+              <div class="w-11 h-11 rounded-xl bg-slate-100 text-slate-800 flex items-center justify-center shrink-0">
+                <i data-lucide="graduation-cap" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-slate-900">1-on-1 Tech Coaching</h3>
+                <p class="mt-2 text-sm text-slate-600 leading-relaxed max-w-xl">
+                  Want to actually understand how your devices work? Patient, plain-English educational guidance is built into every session so you feel confident using your tech.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. HOW IT WORKS (RESPONSIVE STEPPER)
+         ========================================================= -->
+    <section id="how-it-works" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Simple Process</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            How It Works
+          </h2>
+          <p class="mt-2 text-slate-600 text-base">
+            No confusing ticket portals or surprise bills. Just straightforward steps from start to fix.
+          </p>
+        </div>
+
+        <!-- Stepper Grid (Vertical on mobile, 4-column horizontal on desktop) -->
+        <div class="mt-8 sm:mt-12 grid grid-cols-1 lg:grid-cols-4 gap-6 lg:gap-5 relative">
+          <!-- Step 1 -->
+          <div class="relative flex lg:flex-col gap-4 lg:gap-3 bg-slate-50 rounded-2xl p-5 border border-slate-200/70">
+            <div class="w-10 h-10 rounded-xl bg-blue-600 text-white font-bold text-base flex items-center justify-center shrink-0 shadow-sm">
+              1
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Reach Out</h3>
+              <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                Call, text <a href="tel:+17788196841" class="text-blue-600 font-medium hover:underline">(778) 819-6841</a>, or submit the quick request form below.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="relative flex lg:flex-col gap-4 lg:gap-3 bg-emerald-50/50 rounded-2xl p-5 border border-emerald-200/80">
+            <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-bold text-base flex items-center justify-center shrink-0 shadow-sm">
+              2
+            </div>
+            <div>
+              <div class="flex items-center gap-2 flex-wrap">
+                <h3 class="text-base font-bold text-slate-900">Free 10-Min Consult</h3>
+                <span class="text-[11px] font-bold uppercase tracking-wide px-2 py-0.5 rounded-full bg-emerald-100 text-emerald-700">Free</span>
+              </div>
+              <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                Phone or Zoom chat—if we can fix your issue in 10 minutes, it's completely free.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="relative flex lg:flex-col gap-4 lg:gap-3 bg-slate-50 rounded-2xl p-5 border border-slate-200/70">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-white font-bold text-base flex items-center justify-center shrink-0 shadow-sm">
+              3
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Clear Estimate & Fix</h3>
+              <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                Remote support via Zoom or an on-site visit. Travel fee only applies if you're &gt;10 mins from Oakridge.
+              </p>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="relative flex lg:flex-col gap-4 lg:gap-3 bg-slate-50 rounded-2xl p-5 border border-slate-200/70">
+            <div class="w-10 h-10 rounded-xl bg-slate-900 text-white font-bold text-base flex items-center justify-center shrink-0 shadow-sm">
+              4
+            </div>
+            <div>
+              <h3 class="text-base font-bold text-slate-900">Direct Parts & Transparency</h3>
+              <p class="mt-1 text-sm text-slate-600 leading-relaxed">
+                You buy any recommended parts directly so you keep full warranties—zero markups or surprise charges.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. TRANSPARENT PRICING
+         ========================================================= -->
+    <section id="pricing" class="py-14 sm:py-20 bg-slate-50">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Honest Rates</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            Transparent Pricing
+          </h2>
+          <p class="mt-2 text-slate-600 text-base">
+            Simple, upfront hourly rates with a 30-minute minimum—and a free 10-minute consult to start.
+          </p>
+        </div>
+
+        <div class="mt-8 sm:mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+          <!-- Free Consult -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900">Free Consult</h3>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                Start Here
+              </span>
+            </div>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-slate-900">$0</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-grow">
+              10-minute phone or video call to assess your problem. If it's solved in 10 minutes, you pay nothing.
+            </p>
+          </div>
+
+          <!-- Community Rate (Popular Highlight) -->
+          <div class="bg-white rounded-2xl p-6 border-2 border-blue-600 shadow-md flex flex-col relative">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900">Community Rate</h3>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-blue-600 text-white">
+                Popular
+              </span>
+            </div>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-slate-900">$90</span>
+              <span class="text-sm font-medium text-slate-500">/hr</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-grow">
+              For individuals &amp; non-profits in Vancouver. 30-minute minimum ($45).
+            </p>
+          </div>
+
+          <!-- Standard Business Rate -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900">Business Rate</h3>
+            </div>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-slate-900">$180</span>
+              <span class="text-sm font-medium text-slate-500">/hr</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-grow">
+              For businesses &amp; PRECs (Personal Real Estate Corporations). 30-minute minimum ($90).
+            </p>
+          </div>
+
+          <!-- Low-Income Discount -->
+          <div class="bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm flex flex-col">
+            <div class="flex items-center justify-between gap-2">
+              <h3 class="text-base font-bold text-slate-900">Low-Income</h3>
+            </div>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-3xl font-extrabold text-emerald-600">$0*</span>
+            </div>
+            <p class="mt-3 text-sm text-slate-600 leading-relaxed flex-grow">
+              Flexible, discounted, or pro-bono arrangements for neighbours with limited financial resources.
+            </p>
+          </div>
+        </div>
+
+        <!-- Travel Footnote -->
+        <div class="mt-6 flex items-start gap-2.5 text-sm text-slate-600 bg-white border border-slate-200/80 rounded-xl p-4">
+          <i data-lucide="info" class="w-4 h-4 text-blue-600 shrink-0 mt-0.5"></i>
+          <p>
+            <strong>Travel Note:</strong> Travel fees only apply to on-site visits located more than 10 minutes from Oakridge. Remote support via Zoom has zero travel fees.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. ABOUT ROY (COMPACT WITH EXPANDABLE STORY)
+         ========================================================= -->
+    <section id="about" class="py-14 sm:py-20 bg-white border-y border-slate-200/80">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/80">
+          <div class="flex flex-col sm:flex-row items-start gap-5 sm:gap-7">
+            <!-- Roy's Portrait Photo (Place "Roy.jpg" in the same folder as index.html when publishing) -->
+            <div class="relative shrink-0">
+              <img
+                src="Roy.jpg"
+                alt="Roy, founder of Mobile Computer Tech"
+                onerror="this.onerror=null; this.src='https://placehold.co/256x256/0F172A/FFFFFF?text=Roy';"
+                class="w-28 h-28 sm:w-32 sm:h-32 rounded-2xl object-cover object-center border-2 border-white shadow-md bg-slate-900"
+              />
+              <span
+                title="Vancouver, BC"
+                class="absolute -bottom-1.5 -right-1.5 w-6 h-6 rounded-full bg-emerald-600 border-2 border-white flex items-center justify-center shadow-sm"
+              >
+                <i data-lucide="check" class="w-3.5 h-3.5 text-white"></i>
+              </span>
+            </div>
+
+            <div class="flex-1">
+              <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Meet Your Tech</span>
+              <h2 class="mt-1 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+                Hi, I'm Roy.
+              </h2>
+              <p class="mt-3 text-slate-600 text-base leading-relaxed">
+                I'm a retired Silicon Valley software engineer and engineering leader who has been tinkering with computer hardware and software since 1984. In 2023, I started Mobile Computer Tech to give back to the local Vancouver community with honest, patient, and affordable tech support.
+              </p>
+
+              <!-- Expandable Full Story Accordion -->
+              <div class="mt-5">
+                <button
+                  id="storyToggleBtn"
+                  type="button"
+                  aria-expanded="false"
+                  aria-controls="royFullStory"
+                  class="inline-flex items-center gap-2 text-sm font-semibold text-blue-600 hover:text-blue-700 py-2 min-h-[44px] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded-lg"
+                >
+                  <span id="storyToggleText">Read Roy's full story</span>
+                  <i id="storyChevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform duration-200"></i>
+                </button>
+
+                <div id="royFullStory" class="accordion-content">
+                  <div class="accordion-inner">
+                    <div class="pt-3 pb-1 space-y-3 text-sm sm:text-base text-slate-600 leading-relaxed border-t border-slate-200/80 mt-1">
+                      <p>
+                        My lifelong fascination with computers began in 1984, and it led to a rewarding career in Silicon Valley building software and leading engineering and IT support teams.
+                      </p>
+                      <p>
+                        After retiring in Vancouver, I saw how difficult it can be for everyday people to find trustworthy computer help without facing steep markups or confusing jargon. That's why I launched Mobile Computer Tech in 2023.
+                      </p>
+                      <p>
+                        I offer a modest community rate for individuals and non-profits, never take commissions on hardware, and focus on empowering you to understand and feel confident with your technology.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. STREAMLINED MOBILE INTAKE FORM ("REQUEST HELP")
+         ========================================================= -->
+    <section id="contact" class="py-14 sm:py-20 bg-slate-50">
+      <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-left sm:text-center">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600">Get Started</span>
+          <h2 class="mt-2 text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900">
+            Request Help
+          </h2>
+          <p class="mt-2 text-slate-600 text-base">
+            Send a quick note and I'll follow up to schedule your free 10-minute consult. Need help urgently? Call or text <a href="tel:+17788196841" class="text-blue-600 font-semibold hover:underline">(778) 819-6841</a>.
+          </p>
+        </div>
+
+        <!-- Form Card -->
+        <div class="mt-8 bg-white rounded-3xl p-6 sm:p-8 border border-slate-200/80 shadow-sm">
+          <!-- Interactive Intake Form -->
+          <form id="intakeForm" novalidate class="space-y-6">
+            <!-- Inline Sensitive Data Warning Box -->
+            <div class="rounded-xl bg-amber-50 border border-amber-200 p-4 flex items-start gap-3">
+              <i data-lucide="alert-triangle" class="w-5 h-5 text-amber-600 shrink-0 mt-0.5"></i>
+              <p class="text-xs sm:text-sm text-amber-900 leading-relaxed">
+                <strong>Privacy Notice:</strong> Please do <strong>not</strong> submit passwords, banking/financial details, SIN, or sensitive personal/medical information through this web form.
+              </p>
+            </div>
+
+            <!-- Full Name -->
+            <div>
+              <label for="name" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                Full Name <span class="text-red-500">*</span>
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                autocomplete="name"
+                placeholder="e.g., Alex Chen"
+                class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow"
+              />
+            </div>
+
+            <!-- Phone Number & Email Address -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="phone" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                  Phone Number <span class="text-red-500">*</span>
+                </label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  required
+                  autocomplete="tel"
+                  placeholder="e.g., (604) 555-0199"
+                  class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow"
+                />
+              </div>
+
+              <div>
+                <label for="email" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                  Email Address <span class="text-red-500">*</span>
+                </label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="e.g., alex@example.com"
+                  class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow"
+                />
+              </div>
+            </div>
+
+            <!-- Street Address & City (Helpful for on-site visits) -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <div class="sm:col-span-2">
+                <label for="address" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                  Street Address <span class="text-slate-400 font-normal">(for on-site visits)</span>
+                </label>
+                <input
+                  type="text"
+                  id="address"
+                  name="address"
+                  autocomplete="street-address"
+                  placeholder="e.g., 1234 Cambie St"
+                  class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow"
+                />
+              </div>
+
+              <div class="sm:col-span-1">
+                <label for="city" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                  City
+                </label>
+                <input
+                  type="text"
+                  id="city"
+                  name="city"
+                  autocomplete="address-level2"
+                  placeholder="e.g., Vancouver"
+                  class="w-full min-h-[48px] px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow"
+                />
+              </div>
+            </div>
+
+            <!-- Client Type Selector Pills -->
+            <div>
+              <span class="block text-sm font-semibold text-slate-900 mb-2">Client Type</span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5" role="radiogroup" aria-label="Client Type">
+                <label class="cursor-pointer">
+                  <input type="radio" name="client_type" value="Individual / Non-Profit" checked class="peer sr-only" />
+                  <div class="min-h-[48px] px-3 py-2.5 rounded-xl border border-slate-300 text-center text-sm font-semibold text-slate-700 peer-checked:bg-blue-600 peer-checked:text-white peer-checked:border-blue-600 hover:bg-slate-50 peer-checked:hover:bg-blue-700 transition-colors flex items-center justify-center">
+                    Individual / Non-Profit
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="client_type" value="Small Business / PREC" class="peer sr-only" />
+                  <div class="min-h-[48px] px-3 py-2.5 rounded-xl border border-slate-300 text-center text-sm font-semibold text-slate-700 peer-checked:bg-blue-600 peer-checked:text-white peer-checked:border-blue-600 hover:bg-slate-50 peer-checked:hover:bg-blue-700 transition-colors flex items-center justify-center">
+                    Small Business / PREC
+                  </div>
+                </label>
+                <label class="cursor-pointer">
+                  <input type="radio" name="client_type" value="Low-Income Inquiry" class="peer sr-only" />
+                  <div class="min-h-[48px] px-3 py-2.5 rounded-xl border border-slate-300 text-center text-sm font-semibold text-slate-700 peer-checked:bg-blue-600 peer-checked:text-white peer-checked:border-blue-600 hover:bg-slate-50 peer-checked:hover:bg-blue-700 transition-colors flex items-center justify-center">
+                    Low-Income Inquiry
+                  </div>
+                </label>
+              </div>
+            </div>
+
+            <!-- Brief Description of Issue -->
+            <div>
+              <label for="issue" class="block text-sm font-semibold text-slate-900 mb-1.5">
+                Brief Description of Issue <span class="text-red-500">*</span>
+              </label>
+              <textarea
+                id="issue"
+                name="issue"
+                rows="4"
+                required
+                placeholder="Tell me what's going on (e.g., MacBook running very slow, printer won't connect to Wi-Fi, want help setting up a password manager)..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 text-slate-900 placeholder-slate-400 text-base focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 transition-shadow resize-y"
+              ></textarea>
+            </div>
+
+            <!-- Required Terms & Privacy Checkbox -->
+            <div class="flex items-start gap-3">
+              <input
+                type="checkbox"
+                id="terms_accepted"
+                name="terms_accepted"
+                value="Yes"
+                required
+                class="mt-1 w-5 h-5 rounded border-slate-300 text-blue-600 focus:ring-blue-600 cursor-pointer shrink-0"
+              />
+              <label for="terms_accepted" class="text-sm text-slate-700 leading-relaxed cursor-pointer">
+                I agree to the
+                <button
+                  type="button"
+                  data-open-terms
+                  class="text-blue-600 font-semibold underline underline-offset-2 hover:text-blue-700 focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-600 rounded"
+                >
+                  Intake Terms, Service Conditions &amp; Privacy Policy
+                </button>. <span class="text-red-500">*</span>
+              </label>
+            </div>
+
+            <!-- Validation Error Message Box (replaces alert) -->
+            <div id="formErrorBox" class="hidden rounded-xl bg-red-50 border border-red-200 p-3.5 text-sm text-red-700 flex items-center gap-2.5">
+              <i data-lucide="alert-circle" class="w-4 h-4 shrink-0"></i>
+              <span id="formErrorText">Please complete all required fields and agree to the terms.</span>
+            </div>
+
+            <!-- Submit Button -->
+            <button
+              type="submit"
+              id="submitBtn"
+              class="w-full min-h-[52px] bg-blue-600 hover:bg-blue-700 active:bg-blue-800 disabled:opacity-60 disabled:cursor-not-allowed text-white font-semibold text-base px-6 py-3.5 rounded-xl shadow-sm transition-all flex items-center justify-center gap-2"
+            >
+              <span id="submitBtnText">Send Request</span>
+              <i id="submitBtnIcon" data-lucide="send" class="w-4 h-4"></i>
+            </button>
+          </form>
+
+          <!-- Confirmation State (Hidden until submitted) -->
+          <div id="formSuccessState" class="hidden text-center py-6 space-y-4">
+            <div class="w-14 h-14 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center mx-auto border border-emerald-200">
+              <i data-lucide="check-circle-2" class="w-8 h-8"></i>
+            </div>
+            <h3 class="text-xl font-extrabold text-slate-900">Request Received!</h3>
+            <p class="text-sm sm:text-base text-slate-600 max-w-md mx-auto leading-relaxed">
+              Thanks, <span id="confirmName" class="font-semibold text-slate-900"></span>. Roy has received your inquiry and will follow up shortly to arrange your free 10-minute consult.
+            </p>
+            <!-- Subtle Preview Mode Notice (only shown if GOOGLE_SCRIPT_URL is still the placeholder) -->
+            <div id="previewModeNote" class="hidden bg-amber-50 border border-amber-200 rounded-xl p-3.5 text-xs text-amber-900 max-w-md mx-auto">
+              <strong>Preview Mode:</strong> Paste your Google Apps Script Web App URL into <code>GOOGLE_SCRIPT_URL</code> in <code>index.html</code> to send live submissions to your Google Sheet.
+            </div>
+            <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-sm text-slate-700 max-w-md mx-auto">
+              Have an urgent issue? Feel free to call or text directly at
+              <a href="tel:+17788196841" class="font-bold text-blue-600 hover:underline whitespace-nowrap">(778) 819-6841</a>.
+            </div>
+            <button
+              type="button"
+              id="resetFormBtn"
+              class="mt-2 inline-flex items-center justify-center gap-2 text-sm font-semibold text-slate-600 hover:text-slate-900 px-4 py-2.5 rounded-xl hover:bg-slate-100 transition-colors min-h-[44px]"
+            >
+              <i data-lucide="rotate-ccw" class="w-4 h-4"></i>
+              <span>Submit another request</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       7. CLEAN FOOTER (WITH EXTRA MOBILE BOTTOM PADDING)
+       ========================================================= -->
+  <footer class="bg-slate-900 text-slate-300 pt-10 pb-28 md:pb-12 border-t border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div>
+          <div class="flex items-center gap-2.5 text-white font-bold text-lg">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 64 64"
+              class="w-8 h-8 rounded-lg shrink-0"
+              aria-hidden="true"
+            >
+              <rect width="64" height="64" rx="16" fill="#1E293B" />
+              <rect x="12" y="16" width="40" height="27" rx="4" fill="#0F172A" stroke="#F8FAFC" stroke-width="3.5" />
+              <path d="M8 49H56" stroke="#F8FAFC" stroke-width="4" stroke-linecap="round" />
+              <path d="M32 20.5C28.4 20.5 25.5 23.3 25.5 26.8C25.5 31.3 32 37.5 32 37.5C32 37.5 38.5 31.3 38.5 26.8C38.5 23.3 35.6 20.5 32 20.5Z" fill="#3B82F6" />
+              <circle cx="32" cy="26.5" r="2.6" fill="#FFFFFF" />
+              <circle cx="51" cy="13" r="4.5" fill="#10B981" stroke="#1E293B" stroke-width="2" />
+            </svg>
+            <span>Mobile Computer Tech</span>
+          </div>
+          <p class="mt-1.5 text-sm text-slate-400">
+            Vancouver, BC (Based near Oakridge) • Est. 2023
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-4 text-sm">
+          <a href="tel:+17788196841" class="inline-flex items-center gap-2 text-white font-semibold hover:text-blue-400 transition-colors py-1">
+            <i data-lucide="phone" class="w-4 h-4 text-blue-400"></i>
+            <span>(778) 819-6841</span>
+          </a>
+          <span class="text-slate-600 hidden sm:inline">•</span>
+          <a href="sms:+17788196841" class="inline-flex items-center gap-2 text-slate-300 hover:text-white transition-colors py-1">
+            <i data-lucide="message-square" class="w-4 h-4 text-blue-400"></i>
+            <span>Text Message</span>
+          </a>
+          <span class="text-slate-600 hidden sm:inline">•</span>
+          <button
+            type="button"
+            data-open-terms
+            class="text-slate-300 hover:text-white underline underline-offset-2 transition-colors py-1"
+          >
+            Terms &amp; Privacy Policy
+          </button>
+        </div>
+      </div>
+
+      <div class="mt-8 pt-6 border-t border-slate-800 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-500">
+        <p>&copy; 2023–2026 Mobile Computer Tech (Est. 2023). All rights reserved.</p>
+        <p>Honest on-site &amp; remote tech support in Vancouver, BC.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       STICKY MOBILE BOTTOM ACTION BAR (< 768px)
+       ========================================================= -->
+  <div class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 backdrop-blur-md border-t border-slate-200 shadow-[0_-4px_20px_rgba(15,23,42,0.08)] px-3 py-2.5">
+    <div class="grid grid-cols-3 gap-2 max-w-md mx-auto">
+      <a
+        href="tel:+17788196841"
+        class="min-h-[48px] flex items-center justify-center gap-1.5 rounded-xl bg-blue-600 active:bg-blue-700 text-white font-semibold text-sm shadow-sm"
+      >
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span>Call</span>
+      </a>
+      <a
+        href="sms:+17788196841"
+        class="min-h-[48px] flex items-center justify-center gap-1.5 rounded-xl bg-slate-900 active:bg-slate-800 text-white font-semibold text-sm shadow-sm"
+      >
+        <i data-lucide="message-square" class="w-4 h-4"></i>
+        <span>Text</span>
+      </a>
+      <a
+        href="#contact"
+        class="min-h-[48px] flex items-center justify-center gap-1.5 rounded-xl bg-slate-100 active:bg-slate-200 text-slate-900 font-semibold text-sm border border-slate-200"
+      >
+        <i data-lucide="help-circle" class="w-4 h-4 text-blue-600"></i>
+        <span>Request Help</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INTAKE TERMS, SERVICE CONDITIONS & PRIVACY POLICY MODAL
+       ========================================================= -->
+  <div
+    id="termsModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="termsModalTitle"
+    class="hidden fixed inset-0 z-50 flex items-center justify-center p-4 bg-slate-900/60 backdrop-blur-sm"
+  >
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[85vh] flex flex-col shadow-2xl border border-slate-200 overflow-hidden">
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200">
+        <h3 id="termsModalTitle" class="text-lg font-bold text-slate-900">
+          Intake Terms, Service Conditions &amp; Privacy Policy
+        </h3>
+        <button
+          type="button"
+          id="closeTermsModalBtn"
+          aria-label="Close modal"
+          class="w-10 h-10 rounded-xl text-slate-500 hover:bg-slate-100 hover:text-slate-900 flex items-center justify-center transition-colors shrink-0"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="px-6 py-5 overflow-y-auto space-y-4 text-sm text-slate-600 leading-relaxed">
+        <div>
+          <h4 class="font-bold text-slate-900 mb-1">1. Privacy &amp; No Third-Party Sharing</h4>
+          <p>
+            Information submitted through this form is used solely to respond to your inquiry and coordinate technical support. Mobile Computer Tech does not sell, rent, or share your personal contact information with third parties.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-slate-900 mb-1">2. Web Submission Confidentiality Notice</h4>
+          <p>
+            Standard web forms, email, and SMS messages are not end-to-end encrypted. While reasonable care is taken, Mobile Computer Tech cannot guarantee confidentiality for web submissions. Please do not submit passwords, banking details, or sensitive personal data through this form.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-slate-900 mb-1">3. Service Authorization &amp; Liability Waiver</h4>
+          <p>
+            By requesting support, you authorize Mobile Computer Tech to perform on-site, remote, or phone diagnostics and troubleshooting on your devices. Because hardware and software work carries inherent risks (including potential data loss), you are responsible for maintaining current backups. Mobile Computer Tech is not liable for direct, indirect, incidental, or consequential damages arising from pre-existing faults, unbacked-up data, or service work.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="font-bold text-slate-900 mb-1">4. Minimums, Parking &amp; Cancellations</h4>
+          <ul class="list-disc pl-5 space-y-1">
+            <li><strong>Minimum Charge:</strong> On-site and billable remote sessions carry a 30-minute minimum charge after the free 10-minute initial consultation.</li>
+            <li><strong>Paid Parking:</strong> If paid parking is required for an on-site visit, the client is responsible for parking costs.</li>
+            <li><strong>Short-Notice Cancellations:</strong> Cancellations made within 1 hour of a scheduled appointment are subject to a 30-minute cancellation fee.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-6 py-4 bg-slate-50 border-t border-slate-200 flex justify-end gap-3">
+        <button
+          type="button"
+          id="acceptTermsModalBtn"
+          class="min-h-[44px] px-5 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm transition-colors"
+        >
+          I Understand &amp; Agree
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       INTERACTIVE JAVASCRIPT
+       ========================================================= -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize Lucide icons
+      if (window.lucide) {
+        lucide.createIcons();
+      }
+
+      // -------------------------------------------------------
+      // 1. Mobile Navigation Menu Toggle
+      // -------------------------------------------------------
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const menuIconOpen = document.getElementById('menuIconOpen');
+      const menuIconClose = document.getElementById('menuIconClose');
+      const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+      function toggleMobileMenu(forceClose = false) {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        const shouldClose = forceClose || isOpen;
+
+        if (shouldClose) {
+          mobileMenu.classList.add('hidden');
+          menuIconOpen.classList.remove('hidden');
+          menuIconClose.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        } else {
+          mobileMenu.classList.remove('hidden');
+          menuIconOpen.classList.add('hidden');
+          menuIconClose.classList.remove('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        }
+      }
+
+      mobileMenuBtn.addEventListener('click', () => toggleMobileMenu());
+      mobileNavLinks.forEach((link) => {
+        link.addEventListener('click', () => toggleMobileMenu(true));
+      });
+
+      // -------------------------------------------------------
+      // 2. About Roy Expandable Story Accordion
+      // -------------------------------------------------------
+      const storyToggleBtn = document.getElementById('storyToggleBtn');
+      const storyToggleText = document.getElementById('storyToggleText');
+      const storyChevron = document.getElementById('storyChevron');
+      const royFullStory = document.getElementById('royFullStory');
+
+      storyToggleBtn.addEventListener('click', () => {
+        const isExpanded = royFullStory.classList.toggle('open');
+        storyToggleBtn.setAttribute('aria-expanded', String(isExpanded));
+        storyToggleText.textContent = isExpanded ? "Hide Roy's full story" : "Read Roy's full story";
+        storyChevron.style.transform = isExpanded ? 'rotate(180deg)' : 'rotate(0deg)';
+      });
+
+      // -------------------------------------------------------
+      // 3. Terms & Privacy Policy Modal
+      // -------------------------------------------------------
+      const termsModal = document.getElementById('termsModal');
+      const openTermsTriggers = document.querySelectorAll('[data-open-terms]');
+      const closeTermsModalBtn = document.getElementById('closeTermsModalBtn');
+      const acceptTermsModalBtn = document.getElementById('acceptTermsModalBtn');
+      const termsCheckbox = document.getElementById('terms_accepted');
+
+      function openModal() {
+        termsModal.classList.remove('hidden');
+        document.body.classList.add('modal-open');
+        closeTermsModalBtn.focus();
+      }
+
+      function closeModal() {
+        termsModal.classList.add('hidden');
+        document.body.classList.remove('modal-open');
+      }
+
+      openTermsTriggers.forEach((btn) => btn.addEventListener('click', openModal));
+      closeTermsModalBtn.addEventListener('click', closeModal);
+      acceptTermsModalBtn.addEventListener('click', () => {
+        termsCheckbox.checked = true;
+        closeModal();
+      });
+
+      // Close modal on backdrop click or Escape key
+      termsModal.addEventListener('click', (e) => {
+        if (e.target === termsModal) closeModal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !termsModal.classList.contains('hidden')) {
+          closeModal();
+        }
+      });
+
+      // -------------------------------------------------------
+      // 4. Intake Form -> Google Sheets Integration
+      // -------------------------------------------------------
+      // Paste your deployed Google Apps Script Web App URL below to go live:
+      const GOOGLE_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzg2nwi-0AMJnBnF5rUNnSvBcbMXU8YiP7p6QS1JAgIvSDLFFXUn4GP6LjMnvrd29M_/exec';
+
+      const intakeForm = document.getElementById('intakeForm');
+      const formErrorBox = document.getElementById('formErrorBox');
+      const formErrorText = document.getElementById('formErrorText');
+      const formSuccessState = document.getElementById('formSuccessState');
+      const previewModeNote = document.getElementById('previewModeNote');
+      const confirmName = document.getElementById('confirmName');
+      const resetFormBtn = document.getElementById('resetFormBtn');
+      const submitBtn = document.getElementById('submitBtn');
+      const submitBtnText = document.getElementById('submitBtnText');
+
+      function setSubmittingState(isSubmitting) {
+        submitBtn.disabled = isSubmitting;
+        submitBtnText.textContent = isSubmitting ? 'Sending...' : 'Send Request';
+      }
+
+      intakeForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+
+        const nameVal = document.getElementById('name').value.trim();
+        const phoneVal = document.getElementById('phone').value.trim();
+        const emailVal = document.getElementById('email').value.trim();
+        const addressVal = document.getElementById('address').value.trim();
+        const cityVal = document.getElementById('city').value.trim();
+        const issueVal = document.getElementById('issue').value.trim();
+        const clientTypeVal = intakeForm.querySelector('input[name="client_type"]:checked')?.value || 'Individual / Non-Profit';
+        const agreed = termsCheckbox.checked;
+
+        if (!nameVal || !phoneVal || !emailVal || !issueVal) {
+          formErrorText.textContent = 'Please fill in your name, phone number, email address, and a brief description of the issue.';
+          formErrorBox.classList.remove('hidden');
+          return;
+        }
+
+        if (!agreed) {
+          formErrorText.textContent = 'Please review and agree to the Intake Terms, Service Conditions & Privacy Policy before submitting.';
+          formErrorBox.classList.remove('hidden');
+          return;
+        }
+
+        formErrorBox.classList.add('hidden');
+        setSubmittingState(true);
+
+        // Build URL-encoded payload for Google Apps Script / Google Sheets
+        const formData = new URLSearchParams();
+        formData.append('timestamp', new Date().toISOString());
+        formData.append('name', nameVal);
+        formData.append('phone', phoneVal);
+        formData.append('email', emailVal);
+        formData.append('address', addressVal);
+        formData.append('city', cityVal);
+        formData.append('client_type', clientTypeVal);
+        formData.append('issue', issueVal);
+        formData.append('terms_accepted', 'Yes');
+
+        try {
+          if (GOOGLE_SCRIPT_URL === 'YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL') {
+            // Preview simulation when no live Apps Script URL is configured yet
+            await new Promise((resolve) => setTimeout(resolve, 600));
+            previewModeNote.classList.remove('hidden');
+          } else {
+            await fetch(GOOGLE_SCRIPT_URL, {
+              method: 'POST',
+              mode: 'no-cors',
+              body: formData
+            });
+            previewModeNote.classList.add('hidden');
+          }
+
+          confirmName.textContent = nameVal;
+          intakeForm.classList.add('hidden');
+          formSuccessState.classList.remove('hidden');
+        } catch (err) {
+          formErrorText.textContent = 'Something went wrong sending your request. Please call or text (778) 819-6841 directly.';
+          formErrorBox.classList.remove('hidden');
+        } finally {
+          setSubmittingState(false);
+        }
+      });
+
+      resetFormBtn.addEventListener('click', () => {
+        intakeForm.reset();
+        formErrorBox.classList.add('hidden');
+        formSuccessState.classList.add('hidden');
+        previewModeNote.classList.add('hidden');
+        intakeForm.classList.remove('hidden');
+      });
+    });
+  </script>
 </body>
 </html>
